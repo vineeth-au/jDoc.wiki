@@ -2,7 +2,7 @@ This guide is for working on jDoc's source code. To use jDoc, install it with Ho
 
 ## Requirements
 
-- macOS (Linux works for building and testing; see the open Linux support issue)
+- macOS
 - Java 17 or newer
 - Git
 
