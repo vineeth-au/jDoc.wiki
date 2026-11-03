@@ -14,4 +14,5 @@ jdoc --diff 17 21 StringBuilder  # what changed between releases
 - [[Command-Line Reference]] - direct lookups, `-p`, `-m`
 - [[Comparing Releases]] - `--diff`, `--new`, `--removal`
 - [[Configuration and Cache]]
-- [[Troubleshooting]] · [[FAQ]] · [[Contributing]]
+- [[Troubleshooting]]
+- [[Contributing]]
