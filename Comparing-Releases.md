@@ -1,3 +1,4 @@
+# What is and how to use `--diff`, `--new` `--removal`
 
 | Command | Result |
 | --- | --- |
