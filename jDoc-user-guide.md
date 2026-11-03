@@ -3,9 +3,11 @@ jDoc reads official Java SE 17, 21, and 25 API documentation in your macOS termi
 ## Install, update, and uninstall
 
 ```sh
-brew install vineeth-au/tap/jdoc     # install
-brew upgrade jdoc                    # update
-jdoc --version                       # check the installed version
+brew tap toolfoundrylabs/tap
+brew install toolfoundrylabs/tap/jdoc      # install
+brew upgrade jdoc                          # update
+jdoc String                                # browse String's API
+jdoc --diff 17 21 StringBuilder            # what changed between releases
 ```
 
 Homebrew installs the Java runtime jDoc needs, so you don't need to install Java yourself. jDoc doesn't change your `JAVA_HOME` or the Java your projects use.
