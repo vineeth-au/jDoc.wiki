@@ -13,8 +13,8 @@ jdoc --diff 17 21 StringBuilder            # what changed between releases
 ## Where to go next
 - [[Getting Started]]
 - [[Interactive Browser]]
-- [[Command-Line Reference]] How to use direct lookups?
-- [[Comparing Releases]] What is and how to use `--diff`, `--new`, `--removal`
+- [[Command-Line Reference]]
+- [[Comparing Releases]]
 - [[Configuration and Cache]]
 - [[Troubleshooting]]
 - [[Contributing]]
