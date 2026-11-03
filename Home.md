@@ -9,10 +9,10 @@ jdoc --diff 17 21 StringBuilder  # what changed between releases
 **Requirements:** macOS, network access on first lookup of each release. Java is installed for you.
 
 ## Where to go next
-- [[Getting Started]] Install, first run, how jDoc picks a release
-- [[Interactive Browser]] - modes and keys
-- [[Command-Line Reference]] - direct lookups, `-p`, `-m`
-- [[Comparing Releases]] - `--diff`, `--new`, `--removal`
+- [[Getting Started]]
+- [[Interactive Browser]]
+- [[Command-Line Reference]] How to use direct lookups?
+- [[Comparing Releases]] What is and how to use `--diff`, `--new`, `--removal`
 - [[Configuration and Cache]]
 - [[Troubleshooting]]
 - [[Contributing]]
