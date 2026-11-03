@@ -1,3 +1,4 @@
+# How to use direct lookups
 Give a class name for a direct lookup. Short names work when unambiguous; fully qualified names distinguish collisions such as `java.awt.List` and `java.util.List`. Without an interactive terminal, supply a class name for plain-text output.
 
 | Command | Result |
